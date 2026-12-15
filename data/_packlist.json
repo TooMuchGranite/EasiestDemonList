@@ -1,0 +1,467 @@
+[
+    {
+        "name": "Top 5 Pack",
+        "levels": [
+            "Metal_Genesis",
+            "Rebirth",
+            "Crunchy_Apple",
+            "Wobbly_Teeth",
+            "Oblivious"
+        ],
+        "colour": "#000000"
+    },
+    {
+        "name": "EDL Alphabet",
+        "levels": [
+            "Ample_Park",
+            "Bloudeleuste",
+            "Crunchy_Apple",
+            "DarkSpirit",
+            "Electric_Algal_Bloom",
+            "Flighter",
+            "GREGWORLD",
+            "Hollowing",
+            "Inspirative_II",
+            "Jarrell",
+            "Lost_To_Time",
+            "Metal_Genesis",
+            "Neuf_Cercles",
+            "Oblivious",
+            "PopCorn",
+            "Rebirth",
+            "Sidestep",
+            "totality",
+            "Universal_Remote",
+            "Wild_West",
+            "XVIII",
+            "ZXCircleS",
+            "0_Gs_Given"
+        ],
+        "colour": "#000000"
+    },
+    {
+        "name": "Fan Favorite Pack",
+        "levels": [
+            "Electric_Algal_Bloom",
+            "Lost_To_Time",
+            "Oblivious",
+            "CHEXTMIX",
+            "ZXCircleS",
+            "Divine_Dive",
+            "A_Final_Memorial"
+        ],
+        "colour": "#206694"
+    },
+    {
+        "name": "Awful Pack",
+        "levels": [
+            "Jarrell",
+            "Descend",
+            "PopCorn",
+            "PaC",
+            "DarkSpirit"
+        ],
+        "colour": "#7b3900"
+    },
+    {
+        "name": "Banger Tunes Pack",
+        "levels": [
+            "The_Dragons_lair",
+            "Lost_To_Time",
+            "Soesaeh",
+            "A_Final_Memorial",
+            "Everlasting",
+            "SemiCircles",
+            "Phoenix"
+        ],
+        "colour": "#e6b500"
+    },
+    {
+        "name": "Arcadie's Pack",
+        "levels": [
+            "Hollowing",
+            "Undr_Attac",
+            "Space_Nyaaa",
+            "Rebirth",
+            "Cosmic_Dreamer_V2"
+        ],
+        "colour": "#71368a"
+    },
+    {
+        "name": "Ace's Pack",
+        "levels": [
+            "Power_Surge",
+            "Electric_Algal_Bloom",
+            "CHEXTMIX",
+            "Thunderstrike",
+            "A_Final_Memorial"
+        ],
+        "colour": "#ffd900"
+    },
+    {
+        "name": "Big's Pack",
+        "levels": [
+            "Oblivious",
+            "Low_Orbit_Dream",
+            "DraiR",
+            "Infinitude",
+            "A_Final_Memorial"
+        ],
+        "colour": "#5bcaf2"
+    },
+    {
+        "name": "sheeb's Pack",
+        "levels": [
+            "Space_Invaders",
+            "CHEXTMIX",
+            "Lost_To_Time",
+            "Lanthanium",
+            "Soesaeh"
+        ],
+        "colour": "#ff6100"
+    },
+    {
+        "name": "tomm's Pack",
+        "levels": [
+            "Flighter",
+            "Tungsten_Cube",
+            "Everlasting",
+            "Dailen",
+            "evenfall"
+        ],
+        "colour": "#000292"
+    },
+    {
+        "name": "Cori's Pack",
+        "levels": [
+            "totality",
+            "Cosmic_Dreamer_V2",
+            "Portrait",
+            "Lost_To_Time",
+            "Aerophobia"
+        ],
+        "colour": "#e67e22"
+    },
+    {
+        "name": "AwesomeStyles' Pack",
+        "levels": [
+            "CARNIVAL",
+            "ZXCircleS",
+            "aasb",
+            "washington_moshing",
+            "Neuf_Cercles"
+        ],
+        "colour": "#f1d000"
+    },
+    {
+        "name": "reo's Pack",
+        "levels": [
+            "DARKNESS",
+            "SemiCircles",
+            "Dailen",
+            "Fast_n_Spicy",
+            "Red"
+        ],
+        "colour": "#b2fcfc"
+    },
+    {
+        "name": "Chonkey's Pack",
+        "levels": [
+            "Divine_Dive",
+            "Dark_Star_Core",
+            "Dimension_Hopper",
+            "The_Red_Room",
+            "Resurgance"
+        ],
+        "colour": "#077023"
+    },
+    {
+        "name": "Top 1 Pack",
+        "levels": [
+            "CTRL_C",
+            "Rebirth",
+            "Takeoff",
+            "Hollowing",
+            "toxic_sewage",
+            "Intensa_Emozione",
+            "2DaTop",
+            "Force_Field",
+            "CALYPSO_BLITZ",
+            "WELL_RESTED",
+            "Crumbs",
+            "DARKNESS",
+            "Break_The_Rules",
+            "Metal_Genesis",
+            "Cyberize",
+            "s2L3H",
+            "Animus"
+        ],
+        "colour": "#992d22"
+    },
+    {
+        "name": "Bossfight Pack",
+        "levels": [
+            "Space_Invaders",
+            "Dark_Star_Core",
+            "aasb",
+            "PaC",
+            "Wild_West",
+            "Twilight_Darkness",
+            "Undr_Attac"
+        ],
+        "colour": "#999581"
+    },
+    {
+        "name": "Insane Dual Pack",
+        "levels": [
+            "Oblivious",
+            "electric_offline",
+            "Sentinel",
+            "Fast_n_Spicy",
+            "Organon"
+        ],
+        "colour": "#ffbb00"
+    },
+    {
+        "name": "Impossible Beginning Pack",
+        "levels": [
+            "Hollowing",
+            "Ample_Park",
+            "Times_of_Revolution",
+            "Descendance",
+            "Zafari"
+        ],
+        "colour": "#3498db"
+    },
+    {
+        "name": "Impossible Ending Pack",
+        "levels": [
+            "Dark_Star_Core",
+            "Everlasting",
+            "Melting_Point",
+            "rush",
+            "Ghost_Vandalf"
+        ],
+        "colour": "#ff1f1f"
+    },
+    {
+        "name": "What Were They Cooking??? Pack",
+        "levels": [
+            "Full_Coffee",
+            "Last_Judgement",
+            "Hootenanny",
+            "RAGE",
+            "Universal_Remote",
+            "rush"
+        ],
+        "colour": "#ffcf00"
+    },
+    {
+        "name": "1.9 Pack",
+        "levels": [
+            "Bye_bye_Mr_Gawne",
+            "Lost_To_Time",
+            "Demonic_Uprise",
+            "Audacious",
+            "Sentinel",
+            "Liberation"
+        ],
+        "colour": "#52aa4b"
+    },
+    {
+        "name": "2.0 Pack",
+        "levels": [
+            "Blender",
+            "Airtime",
+            "The_Dragons_lair",
+            "Deadly_Impact",
+            "Metal_Genesis",
+            "New_Age_Blizzard"
+        ],
+        "colour": "#da49ac"
+    },
+    {
+        "name": "LOUD Pack",
+        "levels": [
+            "CARNIVAL",
+            "RAGE",
+            "CHEXTMIX",
+            "DJUNGELSKOG",
+            "DIVERGENCE",
+            "GREGWORLD",
+            "XVIII"
+        ],
+        "colour": "#d82626"
+    },
+    {
+        "name": "quiet pack",
+        "levels": [
+            "totality",
+            "electric_offline",
+            "aasb",
+            "washington_moshing",
+            "evenfall"
+        ],
+        "colour": "#27d9d9"
+    },
+    {
+        "name": "XXL Pack",
+        "levels": [
+            "Space_Invaders",
+            "Bloudeleuste",
+            "Lost_To_Time",
+            "Dimension_Hopper",
+            "A_Final_Memorial"
+        ],
+        "colour": "#2ecc71"
+    },
+    {
+        "name": "Space Pack",
+        "levels": [
+            "aasb",
+            "DARKNESS",
+            "Low_Orbit_Dream",
+            "Space_Nyaaa",
+            "Space_Invaders"
+        ],
+        "colour": "#2a4481"
+    },
+    {
+        "name": "Airplane Pack",
+        "levels": [
+            "Propel",
+            "Airtime",
+            "Aerophobia",
+            "Flighter"
+        ],
+        "colour": "#6495db"
+    },
+    {
+        "name": "Nine Circles Pack",
+        "levels": [
+            "Neuf_Cercles",
+            "SemiCircles",
+            "ZXCircleS"
+        ],
+        "colour": "#ff0000"
+    },
+    {
+        "name": "Electric Pack",
+        "levels": [
+            "Electric_Algal_Bloom",
+            "electric_offline",
+            "Electric_Fortress",
+            "Electrodynamixer"
+        ],
+        "colour": "#ffc600"
+    },
+    {
+        "name": "Modern Pack",
+        "levels": [
+            "Blue",
+            "Supercalifragilistic",
+            "Propel",
+            "Dailen",
+            "Disarray"
+        ],
+        "colour": "#1abc9c"
+    },
+    {
+        "name": "Animal Pack",
+        "levels": [
+            "LYNX",
+            "Press_Meow_Finale",
+            "Space_Nyaaa",
+            "Zafari",
+            "Steel_Butterfly",
+            "Phoenix",
+            "Taimiri"
+        ],
+        "colour": "#607d8b"
+    },
+    {
+        "name": "Spark Pack",
+        "levels": [
+            "Oblivious",
+            "Fast_n_Spicy",
+            "ooni",
+            "evenfall"
+        ],
+        "colour": "#524e51"
+    },
+    {
+        "name": "Promoted Pack I",
+        "levels": [
+            "remote_planet",
+            "Carpe_Lucem",
+            "Animus",
+            "Stop_Folowing_Me",
+            "Cyberize",
+            "tkspl",
+            "Break_The_Rules",
+            "CLEAR",
+            "DeathFunk"
+        ],
+        "colour": "#9b59b6"
+    },
+    {
+        "name": "Promoted Pack II",
+        "levels": [
+            "Voyager_II",
+            "Fast_Processing",
+            "Ultramarine",
+            "Luminous_Genocide",
+            "Secret_Box",
+            "Destroid",
+            "The_Colossus_II",
+            "Chzzk",
+            "Takeoff"
+        ],
+        "colour": "#9b59b6"
+    },
+    {
+        "name": "Promoted Pack III",
+        "levels": [
+            "toxic_sewage",
+            "Alphar",
+            "Dreams",
+            "7PM",
+            "s2L3H",
+            "Crumbs",
+            "Lutetia",
+            "2DaTop"
+        ],
+        "colour": "#9b59b6"
+    },
+    {
+        "name": "Promoted Pack IV",
+        "levels": [
+            "Duster",
+            "WELL_RESTED",
+            "CALYPSO_BLITZ",
+            "Lucid",
+            "Pilot",
+            "Trek",
+            "Hyperion",
+            "Ice_Melt",
+            "NeXender_Game"
+        ],
+        "colour": "#9b59b6"
+    },
+    {
+        "name": "Promoted Pack V",
+        "levels": [
+            "Shadow_Garden",
+            "Big_Belly",
+            "CTRL_C",
+            "No_Time_To_Die",
+            "Solaura",
+            "Force_Field",
+            "Fresh_Odyssey",
+            "CRACK",
+            "Intensa_Emozione"
+        ],
+        "colour": "#9b59b6"
+    }
+
+]

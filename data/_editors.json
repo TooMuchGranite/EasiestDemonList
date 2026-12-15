@@ -1,0 +1,32 @@
+[
+    {
+        "role": "owner",
+        "name": "TMG",
+        "link": ""
+    },
+    {
+        "role": "admin",
+        "name": "AwesomeStyles",
+        "link": "https://www.youtube.com/@awesomestyles"
+    },
+    {
+        "role": "helper",
+        "name": "Amaryllis",
+        "link": ""
+    },
+    {
+        "role": "helper",
+        "name": "Melody3",
+        "link": "https://www.youtube.com/channel/UCqIp1BiMjROIrvhP-3NAcsA"
+    },
+    {
+        "role": "helper",
+        "name": "AceK58",
+        "link": "https://www.youtube.com/channel/UCIG2MhEhOT0BfzTLl3HOp8Q"
+    },
+    {
+        "role": "dev",
+        "name": "tomm",
+        "link": "https://www.youtube.com/channel/UCObExuzSHQ7Y6PK78fpos_Q"
+    }
+]
