@@ -1,0 +1,274 @@
+:is(.page-list, .pack-list) :is(.list-container, .level-container, .meta-container) {
+    display: flex;
+    flex-direction: column;
+    padding: clamp(1.5rem, 4vw, 2rem) clamp(1rem, 3vw, 1.5rem);
+    background: var(--color-section-background, var(--color-on-section-background));
+    border-radius: 20px;
+}
+
+:is(.page-list, .pack-list) :is(.list-content, .level-content, .meta-content) {
+    padding: 0.5rem 0;
+}
+
+:is(.page-list, .pack-list) .list-content {
+    max-height: min(24rem, 50vh);
+    overflow-y: auto;
+    padding-right: 1rem;
+}
+
+:is(.page-list, .pack-list) .list {
+    table-layout: auto;
+}
+
+:is(.page-list, .pack-list) .list .rank {
+    text-align: end;
+    padding-right: 1rem;
+}
+
+:is(.page-list, .pack-list) .list .level {
+    width: 100%;
+}
+
+:is(.page-list, .pack-list) .list .level button {
+    background-color: transparent;
+    color: var(--color-on-background);
+    border: none;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    text-align: start;
+    word-break: normal;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+    background-size: 100% 100% !important;
+}
+
+:is(.page-list, .pack-list) .list .level.error button {
+    color: var(--color-error);
+    cursor: not-allowed;
+    text-decoration: line-through;
+}
+
+:is(.page-list, .pack-list) .list .level button:hover {
+    background-color: var(--color-background-hover);
+    color: var(--color-on-background-hover);
+}
+
+:is(.page-list, .pack-list) .list .level.active button {
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+}
+
+/* Level details */
+
+:is(.page-list, .pack-list) .level-container .level-content {
+    display: flex;
+    flex-direction: column;
+}
+
+:is(.page-list, .pack-list) .level-container .level {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    width: 100%;
+    max-width: 48rem;
+    margin: auto;
+}
+
+:is(.page-list, .pack-list) .level-container .level .level-authors {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    grid-auto-rows: max-content;
+    gap: 1rem;
+}
+
+:is(.page-list, .pack-list) .level-container .level .video {
+    aspect-ratio: 16 / 9;
+}
+
+:is(.page-list, .pack-list) .level-container .level .stats {
+    display: flex;
+    flex-wrap: wrap;
+    /* blocks wrap instead of overflowing a phone */
+    justify-content: space-evenly;
+    text-align: center;
+    gap: 1rem 2rem;
+}
+
+:is(.page-list, .pack-list) .level-container .level .stats li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+:is(.page-list, .pack-list) .level-container .level :is(.packs, .level-packs) {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.4em;
+}
+
+.page-list .level-container .level .packs .tag {
+    display: flex;
+    flex-shrink: 0;
+    background-size: 100% 100% !important;
+}
+
+.copy-id {
+    border: 0;
+    background: none;
+    padding: 0;
+    color: inherit;
+    text-decoration: underline dotted;
+    text-underline-offset: 0.25em;
+    cursor: pointer;
+}
+
+.copy-id:hover {
+    color: var(--color-link-hover);
+    text-decoration-style: solid;
+}
+
+.copy-id:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 4px;
+    border-radius: 0.25rem;
+}
+
+:is(.page-list, .pack-list) .level-container .level .level-description {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    text-align: center;
+}
+
+:is(.page-list, .pack-list) .level-container .level .level-description p {
+    max-width: 60ch;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+:is(.page-list, .pack-list) .meta-container .og a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: calc(14%);
+    color: var(--color-link-hover);
+}
+
+/* information box */
+
+:is(.page-list, .pack-list) .meta {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+:is(.page-list, .pack-list) .meta .errors {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+:is(.page-list, .pack-list) .meta .errors .error {
+    padding: 1rem;
+    background-color: var(--color-error);
+    color: var(--color-on-error);
+    border-radius: 0.5rem;
+}
+
+:is(.page-list, .pack-list) .meta .editors {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+:is(.page-list, .pack-list) .meta .editors li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+:is(.page-list, .pack-list) .meta .editors li img {
+    height: 1.25rem;
+}
+
+:is(.page-list, .pack-list) .meta .editors li a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: calc(14%);
+    color: var(--color-link-hover);
+}
+
+.tag {
+    font-family: "Lexend Deca", sans-serif;
+    display: block;
+    border-radius: 14px;
+    color: white;
+    background-color: #5d5d5d;
+    padding: 7px;
+}
+
+.tag p {
+    font-family: "Lexend Deca", sans-serif;
+    display: block;
+    border-radius: 14px;
+    padding: 7px;
+    mix-blend-mode: difference;
+    color: rgb(128, 128, 128);
+}
+
+.page-list .meta .tag-filters {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+}
+
+.page-list .meta .tag-filters .director {
+    font-family: "Lexend Deca", Helvetica, serif;
+    font-size: 1.1rem;
+    appearance: none;
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    color: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.director:hover {
+    cursor: pointer;
+    color: var(--color-link-hover);
+    font-weight: bold;
+    text-decoration: underline;
+    text-decoration-thickness: calc(14%);
+}
+
+.page-list .meta .tag-filters .director:focus-visible {
+    outline: 2px solid #007bff;
+    border-radius: 2px;
+}
+
+/* >= 1025px */
+
+@media (min-width: 1025px) {
+    main.page-list {
+        overflow: hidden;
+        padding-inline: 1rem;
+        background: var(--color-background);
+    }
+
+    :is(.page-list, .pack-list) :is(.list-container, .level-container, .meta-container) {
+        min-height: 0;
+        margin-block: 1rem;
+    }
+
+    :is(.page-list, .pack-list) :is(.list-content, .level-content, .meta-content) {
+        flex: 1;
+        min-height: 0;
+        max-height: none;
+        overflow-y: auto;
+        padding: 0.5rem 0;
+    }
+
+}

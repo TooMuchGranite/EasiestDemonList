@@ -1,0 +1,126 @@
+.nav {
+    --color-background: white;
+    --color-on-background: black;
+    --color-primary: #000000;
+    --color-on-primary: white;
+
+    display: flex;
+    column-gap: 0.25rem;
+}
+
+.nav .nav__tab {
+    min-height: 3rem;
+    padding-top: 4px;
+    border-bottom: 4px solid transparent;
+    display: flex;
+    align-items: center;
+    padding-inline: 0.5rem;
+    transition: border-color 100ms ease;
+}
+
+.nav .nav__tab.router-link-active {
+    border-color: var(--color-on-primary);
+}
+
+.nav .nav__tab:hover {
+    border-color: var(--color-on-primary);
+}
+
+.nav .nav__actions {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.nav .nav__actions .nav__icon {
+    height: 3rem;
+    width: 3rem;
+    border: none;
+    background-color: transparent;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 100ms ease;
+}
+
+.nav .nav__actions .nav__icon:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.nav .nav__actions .nav__icon img {
+    height: 1.5rem;
+}
+
+.nav .nav__actions .nav__cta {
+    margin-left: 1rem;
+    padding: 1rem;
+    background-color: var(--color-on-primary);
+    color: var(--color-primary);
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 0.5rem 0 rgba(0, 0, 102, 0.5);
+    transition: transform 100ms ease;
+}
+
+.nav .nav__actions .nav__cta:hover:not(:active) {
+    transform: translateY(-2px);
+}
+
+/* Desktop: the original roomy tab spacing */
+@media (min-width: 1025px) {
+    .nav {
+        column-gap: 2rem;
+    }
+}
+
+/* Phones: logo on the first row, the four tabs spread across a second row,
+   and the theme / Discord icons pinned to the top-right of the first row. */
+@media (max-width: 600px) {
+    header .nav {
+        flex-basis: 100%;
+    }
+
+    .nav {
+        column-gap: 0;
+    }
+
+    .nav .nav__tab {
+        flex: 1;
+        justify-content: center;
+        padding-inline: 0.25rem;
+    }
+
+    .nav .nav__tab .type-label-lg {
+        font-size: 15px;
+    }
+
+    .nav .nav__actions {
+        position: absolute;
+        top: 0;
+        right: 0.5rem;
+        height: 4rem;
+        flex: none;
+    }
+}
+
+/* Shitty */
+
+.shitty .nav .nav__tab.router-link-active {
+    border-color: transparent;
+    color: orange;
+}
+
+.shitty .nav .nav__tab:hover {
+    border-color: transparent;
+    color: orange;
+}
+
+.shitty .nav .nav__actions .nav__cta {
+    padding: 0.5rem;
+    background-color: #ccc;
+    color: black;
+    border-radius: 0;
+    border: 4px outset #eee;
+}

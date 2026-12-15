@@ -1,0 +1,94 @@
+/* Pack tab strip (HDL look) */
+.packs-nav {
+    z-index: 10;
+    background-color: var(--color-background-hover);
+    height: 56px;
+    /* tabs row height */
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.packs-nav>div {
+    height: 56px;
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+}
+
+.packs-nav button {
+    height: 56px;
+    /* MUST match .packs-nav height */
+    margin: 0;
+    /* touching */
+    border: none;
+
+    /* rounded "tabs" */
+    border-top-left-radius: 0.75em;
+    border-top-right-radius: 0.75em;
+
+    padding: 10px 25px;
+    text-align: start;
+    word-break: normal;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+    flex-shrink: 0;
+
+    /* pack colours may be gradients / images set inline: keep them stretched */
+    background-size: 100% 100% !important;
+}
+
+.packs-nav button p {
+    margin: 0;
+    mix-blend-mode: difference;
+    color: rgb(128, 128, 128);
+}
+
+.pack-list__notice {
+    padding: 12px;
+    margin: 12px;
+    grid-column: 1 / -1;
+}
+
+.pack-list .list .rank {
+    padding-left: 0.75rem;
+}
+
+/* Key: lock the packs layout to the viewport under the 4rem header */
+/* ===== Packs page layout (scrollable columns) ===== */
+/* IMPORTANT: main.css uses main { height:0; flex:1 }.
+   We mirror that here so the grid has a real height and columns can scroll. */
+
+@media (min-width: 1025px) {
+    main.pack-list {
+        grid-template-rows: 56px minmax(0, 1fr);
+        align-items: start;
+        overflow: hidden;
+        padding-inline: 1rem;
+        background: var(--color-background);
+    }
+
+    main.pack-list>.packs-nav {
+        grid-column: 1 / -1;
+        grid-row: 1;
+    }
+
+    main.pack-list>.list-container,
+    main.pack-list>.level-container,
+    main.pack-list>.meta-container {
+        grid-row: 2;
+        align-self: stretch;
+    }
+
+    main.pack-list>.list-container {
+        grid-column: 1;
+    }
+
+    main.pack-list>.level-container {
+        grid-column: 2;
+    }
+
+    main.pack-list>.meta-container {
+        grid-column: 3;
+    }
+}

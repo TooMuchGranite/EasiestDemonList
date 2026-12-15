@@ -1,0 +1,269 @@
+@charset "UTF-8";
+
+main,
+.root,
+.page-list,
+.pack-list,
+.list-container,
+.level-container,
+.meta-container {
+    min-width: 0;
+}
+
+/* Light mode styles */
+:root {
+    /* main background */
+    --color-background: white;
+    --color-on-background: black;
+    /* the "sections" background */
+    --color-section-background: #dedede;
+    --color-on-section-background: #27262c;
+    /* When user hovers on the level */
+    --color-background-hover: #eee;
+    --color-on-background-hover: black;
+    --color-primary: #00bbff;
+    --color-link-hover: #1a5fd6;
+    --color-primary-disabled: #211233;
+    --color-on-primary: black;
+    --color-error: #de0000;
+    --color-on-error: white;
+}
+
+/* Dark mode styles */
+:root.dark,
+.dark.root {
+    color-scheme: dark;
+    /* main background */
+    --color-background: #1c1b1f;
+    --color-on-background: white;
+    /* the "sections" background */
+    --color-section-background: #27262c;
+    --color-on-section-background: #dedede;
+    /* When user hovers on the level */
+    --color-background-hover: #424242;
+    --color-on-background-hover: white;
+    --color-primary: #1156cd;
+    --color-link-hover: #6ea0ff;
+    --color-primary-disabled: #1f213c;
+    --color-on-primary: white;
+    --color-error: #de0000;
+    --color-on-error: white;
+}
+
+/* I dunno why this code exists but I am NOT touching this. If this breaks then Fuck. */
+.shitty.root {
+    --color-background: rgba(0, 0, 0, 0.7);
+    --color-on-background: white;
+    --color-background-hover: #27262c;
+    --color-on-background-hover: white;
+    --color-primary: #6600da;
+    --color-primary-disabled: #3c1f3a;
+    --color-on-primary: white;
+    --color-error: #de0000;
+    --color-on-error: white;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+html {
+    background-color: var(--color-background);
+}
+
+.root {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+    margin: 0;
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+}
+
+.surface {
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+}
+
+h1,
+h2,
+h3 {
+    overflow-wrap: anywhere;
+}
+
+header.surface {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 2rem;
+    /* logo <-> nav */
+    min-height: 4rem;
+    padding: 0 max(0.75rem, calc(25vw - 10rem));
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+}
+
+header .logo {
+    align-self: center;
+    display: flex;
+    align-items: flex-end;
+    gap: 1rem;
+}
+
+header .logo img {
+    height: 3.5rem;
+    /* April fools logo */
+}
+
+header .logo .logo__icon {
+    height: 3rem;
+    margin: 0.5rem 0 0 0.5rem;
+}
+
+header .logo__title,
+header .logo__version {
+    line-height: 4rem;
+}
+
+header .nav {
+    flex: 1;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    flex: 1 0 auto;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.spinner {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    min-height: 12rem;
+}
+
+input[type="checkbox"] {
+    height: 1.25rem;
+    width: 1.25rem;
+    cursor: pointer;
+    margin: 0;
+}
+
+button,
+a,
+[role="button"] {
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+.list-content::-webkit-scrollbar,
+.level-content::-webkit-scrollbar,
+.meta-content::-webkit-scrollbar,
+.board-content::-webkit-scrollbar,
+.player-content::-webkit-scrollbar,
+.levels::-webkit-scrollbar,
+.packs-nav::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+.list-content::-webkit-scrollbar-track,
+.level-content::-webkit-scrollbar-track,
+.meta-content::-webkit-scrollbar-track,
+.board-content::-webkit-scrollbar-track,
+.player-content::-webkit-scrollbar-track,
+.levels::-webkit-scrollbar-track,
+.packs-nav::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.list-content::-webkit-scrollbar-thumb,
+.level-content::-webkit-scrollbar-thumb,
+.meta-content::-webkit-scrollbar-thumb,
+.board-content::-webkit-scrollbar-thumb,
+.player-content::-webkit-scrollbar-thumb,
+.levels::-webkit-scrollbar-thumb,
+.packs-nav::-webkit-scrollbar-thumb {
+    background: rgba(160, 160, 160, 0.6);
+    border-radius: 999px;
+}
+
+.list-content::-webkit-scrollbar-thumb:hover,
+.level-content::-webkit-scrollbar-thumb:hover,
+.meta-content::-webkit-scrollbar-thumb:hover,
+.board-content::-webkit-scrollbar-thumb:hover,
+.player-content::-webkit-scrollbar-thumb:hover,
+.levels::-webkit-scrollbar-thumb:hover,
+.packs-nav::-webkit-scrollbar-thumb:hover {
+    background: rgba(160, 160, 160, 0.8);
+}
+
+.list-content::-webkit-scrollbar-button,
+.level-content::-webkit-scrollbar-button,
+.meta-content::-webkit-scrollbar-button,
+.board-content::-webkit-scrollbar-button,
+.player-content::-webkit-scrollbar-button,
+.levels::-webkit-scrollbar-button,
+.packs-nav::-webkit-scrollbar-button {
+    display: none;
+    width: 0;
+    height: 0;
+}
+
+@media (min-width: 1025px) {
+
+    header.surface {
+        height: 4rem;
+        flex-wrap: nowrap;
+    }
+
+    main {
+        display: grid;
+        grid-template-columns:
+            minmax(16rem, 1fr) minmax(16rem, 2fr) minmax(16rem, 1fr);
+        grid-template-rows: minmax(0, 1fr);
+        gap: 0 2rem;
+        flex: none;
+        height: calc(100vh - 4rem);
+        height: calc(100dvh - 4rem);
+        min-height: 0;
+        padding: 0;
+    }
+
+    .spinner {
+        grid-column: span 3;
+    }
+}
+
+.shitty .surface {
+    padding: 1.5rem;
+    border: 2px solid var(--color-on-background);
+}
+
+.shitty header.surface {
+    padding: 0 calc(25vw - 10rem);
+    margin-bottom: 1.5rem;
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+}
+
+.shitty.root {
+    padding: 1.5rem;
+    background-image: url("/assets/april-background.jpg");
+    background-size: cover;
+}
+
+.shitty main {
+    column-gap: 1.5rem;
+}
+
+.toggle-shitty:not(:hover) img {
+    display: none;
+}
